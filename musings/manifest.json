@@ -4,16 +4,16 @@
     "ts": "2026-12-19T12:20:00Z",
     "tier": "public",
     "path": "data/2026-12-19-1750.json",
-    "size": 142,
-    "hash": "89ea5b460337337d1986b2103a3c812ff2995d623ba409de98a5049792bba9cd"
+    "size": 166,
+    "hash": "d65ffbf8aef1c71ef4b5adb49dd9be1a7129668c061f0b0887e7c9ee9fd4ecf9"
   },
   {
     "id": "2026-11-17-0415",
     "ts": "2026-11-16T22:45:00Z",
     "tier": "public",
     "path": "data/2026-11-17-0415.json",
-    "size": 166,
-    "hash": "56b90d89cf5c0bff669694deff24f9b64809b44a7c91dd190b3137171df1117e"
+    "size": 142,
+    "hash": "63006c9b5a2f3614a539308e5858c72161342116f6398cf0a76f497eecfa585a"
   },
   {
     "id": "2026-10-04-0501",

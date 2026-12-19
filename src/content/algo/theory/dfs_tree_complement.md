@@ -5,7 +5,6 @@ date: 2026-11-19
 tags: [algorithm]
 ---
 
-
 Prerequisite: [DFS-Trees](https://codeforces.com/blog/entry/68138)
 
 Consider the following problem:
